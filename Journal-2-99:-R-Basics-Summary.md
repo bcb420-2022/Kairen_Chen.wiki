@@ -1,0 +1,1 @@
+Same situation as journal entry 1-99 
