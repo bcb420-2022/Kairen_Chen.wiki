@@ -4,7 +4,7 @@ Welcome to the Kairen_Chen wiki!
 
 =Journal=
 
-[[Journal 0 0: Template]]
+[[Journal 0-0: Template]]
 
 == General Course Preparations ==
 [[Journal 1-2: Template]]
