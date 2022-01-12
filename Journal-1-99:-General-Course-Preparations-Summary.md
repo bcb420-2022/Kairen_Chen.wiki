@@ -1,1 +1,0 @@
-I already went to the majority of these during bch441, so there are very little actual information on the separate journal entries, so I have compile a summary of those journal entries
