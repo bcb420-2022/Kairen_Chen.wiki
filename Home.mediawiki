@@ -24,6 +24,8 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 1-3: Your Course Journal]]
 
+[[Journal 1-6: Data Backup Best Practice]]
+
 [[Journal 1-99: General Course Preparations Summary]]
 
 == R Basics ==
