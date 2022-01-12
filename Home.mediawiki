@@ -2,6 +2,13 @@ Welcome to the Kairen_Chen wiki!
 
 =Personal Information=
 
+Name: Kairen Chen
+
+5th Year Student in Bioinformatics and Computational Biology
+
+Email: kairen.chen@mail.utoronto.ca
+
+
 =Journal=
 
 == Not grouped ==
