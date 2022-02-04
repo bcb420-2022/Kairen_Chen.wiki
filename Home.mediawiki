@@ -36,4 +36,8 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 2-99: R Basics Summary]]
 
+== Data Set selection and initial Processing (assignment 1) ==
+
+[[Journal 4]]
+
 =Assignment=
