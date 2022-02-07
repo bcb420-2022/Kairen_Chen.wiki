@@ -7,7 +7,8 @@
 
 : There are 4 parts, get data, clean and map data, normalize data, interpret data
 
-: Getting data. Problems: I do not yet know what I am interested in. I supposed it means within the subset that I found interesting, choose one with most coverage, but how do I know it is enough coverage? 
+: '''Getting data. Problems:'''
+: I do not yet know what I am interested in. I supposed it means within the subset that I found interesting, choose one with most coverage, but how do I know it is enough coverage? 
 
 : another problem, I am not sure when am I supposed to used docker, I guess I am supposed to just run r scripts in docker cli? But then, how can I get the r script into the container.  Also why do I now have no images? I only have a container, when I last opened docker, the images were there?
 
