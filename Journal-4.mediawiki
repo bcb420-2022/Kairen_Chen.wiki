@@ -17,6 +17,8 @@
 
 : the announcement post on 2/7/2022 made it clearer, so enough coverage is 3 replicate, also should have a publication associated with it, and have a count file (which I already know from lecture video)
 
+: ok, so I just want to note one interesting thing about the due date of this assignment, last year (in 2020-2021 academic year), it was due on 2/23/2021, which was the 6th week of the winter semester, this year it is due on 2/15/2022, which is ''also'' the 6th week of the winter semester, also s section code courses begin on 1/11/2021 and 1/10/2022, respectively. (Even though the archived calendar of 2020-2021 says 1/4/2021, the winter semester start was in fact pushed back one week). The reason why assignment 1 was due later last year, was because despite the same start date, reading week was between the 5th week and 6th week for 2021, and between 6th week and 7th week for 2022. 
+
 === Conclusion and outlook===
 
 : Describe ...
