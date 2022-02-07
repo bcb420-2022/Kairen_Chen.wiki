@@ -21,6 +21,8 @@
 
 : I choose a dataset, but I can't tell if it is bulk or single cell (reading it associated paper it mentioned both), and if my understanding is correct, that a Heatmap comparing expression of genes can be used to determined what coverage it has, then I may have chosen a dataset with a small subset of genes, but then from the dataset from other students, their heat map does not looks that different. Also, is the number of samples in GEO not biological replicates? So my question how do I tell the coverage?, and how do I tell if it is bulk or single cell? and how do I tell if there is biological replicates?
 
+: cleaning the data is fine, but I do not remember if we need to use a raw count or normalized count file, I do remember it was mentioned in a lecture video, probably should go check that
+
 === Conclusion and outlook===
 
 : Describe ...
