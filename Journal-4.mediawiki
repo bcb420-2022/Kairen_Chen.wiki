@@ -15,6 +15,8 @@
 
 : So, the simplest way to write code and use docker, is to just navigate (in terminal) to the folder that I want to put the r code in, run the "docker run" command as provided on the r basic unit on GitHub, and then open a web browser to localhost:8787 and then you get an RStudio running in docker (I think), I do want to figure out a way that I can do the first two step without using the terminal, and just by using docker desktop, but this is fine for now.
 
+: the announcement post on 2/7/2022 made it clearer, so enough coverage is 3 replicate, also should have a publication associated with it, and have a count file (which I already know from lecture video)
+
 === Conclusion and outlook===
 
 : Describe ...
