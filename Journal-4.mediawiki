@@ -11,7 +11,9 @@
 
 : another problem, I am not sure when am I supposed to used docker, I guess I am supposed to just run r scripts in docker cli? But then, how can I get the r script into the container.  Also why do I now have no images? I only have a container, when I last opened docker, the images were there?
 
-: Activity 2 Notes ...
+: Ok, so I guess the image just didn't load properly, they are here now.
+
+: So, the simplest way to write code and use docker, is to just navigate (in terminal) to the folder that I want to put the r code in, run the "docker run" command as provided on the r basic unit on GitHub, and then open a web browser to localhost:8787 and then you get an RStudio running in docker (I think), I do want to figure out a way that I can do the first two step without using the terminal, and just by using docker desktop, but this is fine for now.
 
 === Conclusion and outlook===
 
