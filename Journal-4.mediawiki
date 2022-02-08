@@ -24,6 +24,8 @@
 
 : cleaning the data is fine, but I do not remember if we need to use a raw count or normalized count file, I do remember it was mentioned in a lecture video, probably should go check that
 
+: asked professor in lecture, use raw count, and how to determine how many biological replicate is through sample, like each sample is a biological replicate and a condition, coverage is like how many ensemble id (I have around 15000), bulk or single cell can largely be determined by platform, and single cell data is much larger because it has many more samples per gene/ensemble id. 
+
 === Conclusion and outlook===
 
 : Describe ...
