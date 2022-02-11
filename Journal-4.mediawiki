@@ -12,22 +12,29 @@
 
 : another problem, I am not sure when am I supposed to used docker, I guess I am supposed to just run r scripts in docker cli? But then, how can I get the r script into the container.  Also why do I now have no images? I only have a container, when I last opened docker, the images were there?
 
+: '''Docker issues:'''
 : Ok, so I guess the image just didn't load properly, they are here now.
 
 : So, the simplest way to write code and use docker, is to just navigate (in terminal) to the folder that I want to put the r code in, run the "docker run" command as provided on the r basic unit on GitHub, and then open a web browser to localhost:8787 and then you get an RStudio running in docker (I think), I do want to figure out a way that I can do the first two step without using the terminal, and just by using docker desktop, but this is fine for now.
 
+: '''choosing a dataset: clarification'''
 : the announcement post on 2/7/2022 made it clearer, so enough coverage is 3 replicate, also should have a publication associated with it, and have a count file (last one I already know from lecture video)
 
+: '''side note:'''
 : ok, so I just want to note one interesting thing about the due date of this assignment, last year (in 2020-2021 academic year), it was due on 2/23/2021, which was the 6th week of the winter semester, this year it is due on 2/15/2022, which is ''also'' the 6th week of the winter semester. s section code courses begin on 1/11/2021 and 1/10/2022, respectively. (Even though the archived calendar of 2020-2021 says 1/4/2021, the winter semester start was in fact pushed back one week). The reason why assignment 1 was due later last year, was because despite the same start date, reading week was between the 5th week and 6th week for 2021, and between 6th week and 7th week for 2022. (i.e. last year assignment was after before reading week and this year it was due before reading week)
 
+: '''choosing a dataset: questions'''
 : I choose a dataset, but I can't tell if it is bulk or single cell (reading it associated paper it mentioned both), and if my understanding is correct, that a Heatmap comparing expression of genes can be used to determined what coverage it has, then I may have chosen a dataset with a small subset of genes, but then from the dataset from other students, their heat map does not looks that different. Also, is the number of samples in GEO not biological replicates? So my question how do I tell the coverage?, and how do I tell if it is bulk or single cell? and how do I tell if there is biological replicates?
 
 : cleaning the data is fine, but I do not remember if we need to use a raw count or normalized count file, I do remember it was mentioned in a lecture video, probably should go check that
 
+: '''choosing a dataset: clarification part II'''
 : asked professor in lecture, use raw count, and how to determine how many biological replicate is through sample, like each sample is a biological replicate and a condition, coverage is like how many ensemble id (I have around 17000), bulk or single cell can largely be determined by platform, and single cell data is much larger because it has many more samples per gene/ensemble id. 
 
+: '''a note:'''
 : my samples are named something like CRXLCA_d90_1 or control_d90_1, control is just control, CRXLCA should refer to cone-rod homeobox  Leber congenital amaurosis which I believe means that a patient has Leber congenital amaurosis, an eye disorder and mutation in cone-rod homeobox, a gene. 
 
+: '''side note 2:'''
 : I did not want to put this in the notebook, but interestingly, all the healthy subject and the LCA subject, were mother and daughter pairs, the patient were both LCA dominant, so I guess the fathers were also LCA dominant. 
 
 : Also unrelated to the assignment, but I was wondering why mycoplasma (a bacteria) needs to be tested for doing IPSC. Apparently, cell lines can be easily contaminated with mycoplasma. (And yes, contamination is bad)
