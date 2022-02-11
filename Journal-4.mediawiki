@@ -28,6 +28,8 @@
 
 : my samples are named something like CRXLCA_d90_1 or control_d90_1, control is just control, CRXLCA should refer to cone-rod homeobox  Leber congenital amaurosis which I believe means that a patient has Leber congenital amaurosis, an eye disorder and mutation in cone-rod homeobox, a gene. 
 
+: I did not want to put this in the notebook, but interestingly, all the healthy subject and the LCA subject, were mother and daughter pairs, the patient were both LCA dominant, so I guess the fathers were also LCA dominant. 
+
 === Conclusion and outlook===
 
 : Describe ...
