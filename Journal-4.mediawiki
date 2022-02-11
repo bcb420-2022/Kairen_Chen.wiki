@@ -39,6 +39,8 @@
 
 : Also unrelated to the assignment, but I was wondering why mycoplasma (a bacteria) needs to be tested for doing IPSC. Apparently, cell lines can be easily contaminated with mycoplasma. (And yes, contamination is bad)
 
+
+: add this to the notebook "I choose a dataset that has nothing to do with cancer and involves gene therapy, also has to be associated with a publication"
 === Conclusion and outlook===
 
 : Describe ...
