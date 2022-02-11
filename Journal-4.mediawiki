@@ -24,11 +24,13 @@
 
 : cleaning the data is fine, but I do not remember if we need to use a raw count or normalized count file, I do remember it was mentioned in a lecture video, probably should go check that
 
-: asked professor in lecture, use raw count, and how to determine how many biological replicate is through sample, like each sample is a biological replicate and a condition, coverage is like how many ensemble id (I have around 15000), bulk or single cell can largely be determined by platform, and single cell data is much larger because it has many more samples per gene/ensemble id. 
+: asked professor in lecture, use raw count, and how to determine how many biological replicate is through sample, like each sample is a biological replicate and a condition, coverage is like how many ensemble id (I have around 17000), bulk or single cell can largely be determined by platform, and single cell data is much larger because it has many more samples per gene/ensemble id. 
 
 : my samples are named something like CRXLCA_d90_1 or control_d90_1, control is just control, CRXLCA should refer to cone-rod homeobox  Leber congenital amaurosis which I believe means that a patient has Leber congenital amaurosis, an eye disorder and mutation in cone-rod homeobox, a gene. 
 
 : I did not want to put this in the notebook, but interestingly, all the healthy subject and the LCA subject, were mother and daughter pairs, the patient were both LCA dominant, so I guess the fathers were also LCA dominant. 
+
+: Also unrelated to the assignment, but I was wondering why mycoplasma (a bacteria) needs to be tested for doing IPSC. Apparently, cell lines can be easily contaminated with mycoplasma. (And yes, contamination is bad)
 
 === Conclusion and outlook===
 
