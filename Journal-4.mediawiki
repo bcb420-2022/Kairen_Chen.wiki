@@ -42,6 +42,8 @@
 : add this to the notebook "I choose a dataset that has nothing to do with cancer and involves gene therapy, also has to be associated with a publication"
 
 : ok so maybe I should read the file name more carefully, apparently they were referring to the mutation that was being studied on. There were 2 pairs of raw count and normalized count file, and there were also 2 mutation that this study was interested in. Since I did not read the file name (which includes name of mutation on the protein level), so I was confusing why the second mutation did not appear in the first pair of files (I realized that because if there are 1 patient and 1 control per mutation, and 3 organoid was derived from each person, then there should be 12 organoid in total, but the first pairs of files, only contain 6)
+
+: (note to self: biological replicate means biologically different samples, technical replicate means repeated measurement on the same biological replicate, paired means it comes from the same person, unpaired comes from different person, I think)
 === Conclusion and outlook===
 
 : Describe ...
