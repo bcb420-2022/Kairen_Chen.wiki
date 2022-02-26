@@ -1,0 +1,25 @@
+=UniProtKB/Swiss-Prot and UniProtKB/TrEMBL=
+
+'''1.  What sort of data is it? What sort of information does it offer us?'''
+* It is data on proteins from various species (including human), specifically Swiss-Prot is on protein that are manually annotated and TrEMBL is on protein that computationally annotated. One key difference is that Swiss-Prot is non-redundant which does mean that all protein from a gene are the same entry, whereas that is not the case in TrEMBL. In other words, Swiss-Prot treat all protein isoform as one protein, but TrEMBL treat them as separate proteins. Swiss-Prot has around 556 thousand entry, but TrEMBL has around 225 million entries. 
+
+'''2.  When and where was it published? Was it published?'''
+* It was originally published in 1997, (ref 1), the latest publication was in 2021 (ref 2)
+
+'''3.  Is this annotation set updated regularly or is it a static source?'''
+* Prior to and including 2019, it was updated every 4 weeks, butor the update in January is 6 weeks and one of the updates in summer i7 weeks. So there was around 11-12 updates per year. Updates in 2020 was reduced to every 8 weeks and the duration between the December update and the February updates is 10 weeks. In particular to note, there was 24 weeks between the third update (June) and the fourth update (November), resulting in only 4 updates in 2021. The latest updates was in November 17, 2021. I speculate that the 3/23 (which would make it 18 weeks from last update) 5/18 (26 weeks). As for the day of the week, from what I can find, it was always on a Wednesday. 
+
+'''4.  Where can I find this data? (link to the download web address or ftp site or publication where it can be found)'''
+* Either download the entire data set from the [https://ftp.uniprot.org/pub/databases/uniprot/ ftp site], or one can download a subset from a search result on [https://www.uniprot.org/uniprot/ the website]
+
+'''5.  How is the data formatted and released? Does it exist in some sort of standard file format?'''
+* From the website, it can be either Flat Text, XML, RDF/XML, FASTA, Tab-separated, GFF, or Excel. From the ftp site, it can be either Flat Text, XML, RDF/XML, FASTA
+
+'''6.  What identifiers are associated with these annotations?'''
+* It uses protein accession number
+
+
+'''References'''
+
+# Bairoch, A, and R Apweiler. The SWISS-PROT protein sequence database: its relevance to human molecular medical research. ''Journal of molecular medicine (Berlin, Germany)'' vol. 75,5 (1997): 312-6.
+# UniProt Consortium (2021). UniProt: the universal protein knowledgebase in 2021. ''Nucleic acids research, 49''(D1), D480–D489. https://doi.org/10.1093/nar/gkaa1100
