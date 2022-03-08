@@ -6,7 +6,7 @@
 * GO Biological Processes, immune responses: 1888
 * Reactome, immune system: 2041
 * Wiki Pathway, allograft rejection: 88
-* Also I thought everyone should have the gene query set, but it seems like everyone's top term is not necessarily the same. 
+* Also I thought everyone should have the same gene query set, but it seems like everyone's top term is not necessarily the same. 
 
 '''3. How many genes from our query are found in the above genesets?'''
 * I assume this is referring to number of genes in your query that are also in the term
