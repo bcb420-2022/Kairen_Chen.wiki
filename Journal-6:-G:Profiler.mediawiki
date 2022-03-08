@@ -28,6 +28,8 @@
 * This is one of the confusing things too, I reran the query with just TFEC, and it just gave me no result
 * However, from other people's journal entry, it does seems like there is 
 * Anyway, my answer is no and no. 
+* BUT, I did it again, after the lecture, with all result turn on
+* and it does make, so yes, and it is associated with heat (cellular response to heat, response to heat, response to temperature stimulus), and if we limit this between 5-200, the only term were this. Also the term only appear in GO: biological process
 
 
 '''References'''
