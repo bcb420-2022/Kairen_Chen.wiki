@@ -1,5 +1,5 @@
 '''1. What is the top term returned in each data source?'''
-* For Go biological process, it is immune response, for Reactome, it is immune system, for Wiki Pathway, it is allograft rejection, which is consider part of immune system, and commonly occur has a resulting of organ transplant (i.e. transplant rejection). 
+* For Go biological process, it is immune response, for Reactome, it is immune system, for Wiki Pathway, it is allograft rejection, which is consider part of immune system, and commonly occur as a result of organ transplant (i.e. transplant rejection). 
 
 '''2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term) '''
 * I assume this is referring to the genesets of the top terms in each data source, so the number of genes in a term
