@@ -22,6 +22,7 @@
 '''5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 * ok, I actually had no idea what this means, so I went and did some reading on that 
 * Assume this means classifying histopathological (how the tissue look like under microscope), then the 4 types are, serous, clear cell, endometrioid, and mucinous (ref 1)
+* but it seems like there are a lot of other classification
 
 '''6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?'''
 * This is one of the confusing things too, I reran the query with just TFEC, and it just gave me no result
