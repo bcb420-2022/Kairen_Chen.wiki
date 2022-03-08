@@ -31,7 +31,7 @@
 * Anyway, my answer is no and no. 
 * BUT, I did it again, after the lecture, with all result turn on
 * and this time it does return result, so yes, and it is associated with heat (cellular response to heat, response to heat, response to temperature stimulus), and if we limit this between 5-200, the only term were this. Also these terms only appear in GO: biological process
-* I also download the gem file from with the whole query (limiting to 5-200), and that yield the same results
+* I also download the gem file output from running g:profiler with the whole query (limiting to 5-200), and that yield the same results
 
 
 '''References'''
