@@ -38,7 +38,8 @@ Email: kairen.chen@mail.utoronto.ca
 
 == Assignment 1==
 
-[[Journal 4: Data Set selection and initial Processing]]
+Data Set selection and initial Processing
+[[Journal 4]]
 
 == Annotation sources (homework 1) ==
 
