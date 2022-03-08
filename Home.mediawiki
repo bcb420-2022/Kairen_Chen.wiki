@@ -36,14 +36,16 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 2-99: R Basics Summary]]
 
-== Assignment 1==
+== Assignments==
 
 Data Set selection and initial Processing
 [[Journal 4]]
 
-== Annotation sources (homework 1) ==
+== Homeworks ==
 
 [[Journal 5]]
+
+[[Journal 6: G:Profiler]]
 
 
 =Assignment=
