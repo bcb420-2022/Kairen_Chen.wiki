@@ -36,9 +36,9 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 2-99: R Basics Summary]]
 
-== Data Set selection and initial Processing (assignment 1) ==
+== Assignment 1==
 
-[[Journal 4]]
+[[Journal 4: Data Set selection and initial Processing]]
 
 == Annotation sources (homework 1) ==
 
