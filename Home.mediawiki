@@ -38,12 +38,14 @@ Email: kairen.chen@mail.utoronto.ca
 
 == Assignments==
 
-Data Set selection and initial Processing
-[[Journal 4]]
+
+[[Journal 4]] Data Set selection and initial Processing
+
+[[Journal 7: Differential Gene expression and Preliminary ORA]]
 
 == Homeworks ==
 
-[[Journal 5]]
+[[Journal 5]] Annotation Sources
 
 [[Journal 6: G:Profiler]]
 
