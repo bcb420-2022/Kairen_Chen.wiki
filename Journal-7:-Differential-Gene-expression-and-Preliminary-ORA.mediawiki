@@ -19,7 +19,7 @@
 
 : It was rather exciting, that my top terms of the g:profiler query have something to do with vision, and with the ordered query, which has more top terms related to vision, even more so. 
 
-: It was quite fun to learn about phototransduction.
+: It was quite fun to learn about phototransduction (and conclude that phototransduction in human probably do not work with photons from non-visible light)
 
 === Conclusion and outlook===
 
