@@ -22,6 +22,6 @@
 
 === Conclusion and outlook===
 
-: details
+: Apparently, something is wrong with my computer, and r in docker keep lagging
 
-: details
+: I am going to start A3 on Friday (3/18), because I think I start too late (not because of assignment was too much to do) but that I did not have enough time to ask question. 
