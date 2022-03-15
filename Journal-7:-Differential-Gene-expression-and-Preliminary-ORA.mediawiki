@@ -7,10 +7,11 @@
 
 : I think essentially, this assignment is just plotting the heatmap in different ways
 
-: '''Title'''
 : I keep having trouble with making the heatmap, I guess my computer cannot handle generate that big of a heat map. And also, is the heatmap process are that computationally expensive? I suspect that heat maps compute cost is linear with number of rows. Either way, I ask the professor, and she said it is ok to just show a portion. 
 
 : also whenever I run the biomart part of assignment 1. There keep appearing an SSL certificate problem, I ended up just saving the initial heatmap matrix as a rds object.
+
+: the SSL certificate problem really forbids me for doing anything. (Also its not even my problem, since it sometimes after a while goes away)
 
 : I think the rest of the processing with the cancer data, i do not have to do that for the assignment it, right? I probably should listen to the recorded lecture. Also I probably should go to the lecture 
 
@@ -18,7 +19,7 @@
 
 : It was rather exciting, that my top terms of the g:profiler query have something to do with vision, and with the ordered query, which has more top terms related to vision, even more so. 
 
-
+: It was quite fun to learn about phototransduction.
 
 === Conclusion and outlook===
 
