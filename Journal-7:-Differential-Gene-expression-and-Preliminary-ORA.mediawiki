@@ -14,6 +14,10 @@
 
 : I think the rest of the processing with the cancer data, i do not have to do that for the assignment it, right? I probably should listen to the recorded lecture. Also I probably should go to the lecture 
 
+: OK, so I realize that to do over representation analysis, we just use g:profiler, no wonder why I can cannot find code about that on the lecture. 
+
+: It was rather exciting, that my top terms of the g:profiler query have something to do with vision, and with the ordered query, which has more top terms related to vision, even more so. 
+
 
 
 === Conclusion and outlook===
