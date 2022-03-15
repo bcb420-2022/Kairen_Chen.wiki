@@ -21,6 +21,8 @@
 
 : It was quite fun to learn about phototransduction (and conclude that phototransduction in human probably do not work with photons from non-visible light)
 
+: I realized I made a mistake at around 18:30, that the limma is much better, by comparing the log FC, with simple model of limma CRX's log FC was actually -280 compare to that the simple model of edgeR, which was 0.47, which does not even make sense since CRX is supposed to be down regulated. So I change the code and thankfully I made it in time, and yes the ORA has stronger evidence. Also pulling into a new repo and it was complied. Oh thank goodness
+
 === Conclusion and outlook===
 
 : Apparently, something is wrong with my computer, and r in docker keep lagging
