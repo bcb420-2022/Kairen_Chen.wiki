@@ -1,0 +1,27 @@
+Do we use the human from march 1 2021
+
+and what part of it do we use it
+
+
+'''1. Explain the reasons for using each of the above parameters.'''
+* I don't know, let me read the paper
+
+'''2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: '''
+* For Mesenchymal, it is 
+* For Immunoreactive, it is
+
+'''3. What is its pvalue, ES, NES and FDR associated with it.'''
+* For Mesenchymal, it is 
+* For Immunoreactive, it is
+
+'''4. How many genes in its leading edge?'''
+* For Mesenchymal, it is 
+* For Immunoreactive, it is
+
+'''5. What is the top gene associated with this geneset.'''
+* For Mesenchymal, it is 
+* For Immunoreactive, it is
+
+'''References'''
+
+# 
