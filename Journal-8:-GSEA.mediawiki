@@ -6,7 +6,13 @@ and what part of it do we use it
 
 turn out we used "Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt" instead. (from discussion on quercus
 
-However, when I look at the code for getting the gmt, it gets my the march 2022 one, Professor Isserlin does tell us that using the more recent one is better, so I was wondering, if she meant to use the 2022 one instead, and the assignment page is just there from last year. 
+However, when I look at the code for getting the gmt, it gets my the march 2022 one, Professor Isserlin does tell us that using the more recent one is better, so I was wondering, if she meant to use the 2022 one instead, and the assignment page is just there from last year.
+
+Also, it seems that the rank file in the cytoscape workflow repo is exactly the same as the one provided to us on the GitHub page/quercus assignment page.
+
+That make the assignment a lot easier, and I am going to make a guess, that the parameter of maximum geneset size of 200, minimum geneset size of 15, gene set permutation, has already been set in the protocol2_createEM.rmd file. 
+
+I found the first two, I am not sure why in GSEA 4.0.2, there is no the parameter on -permute gene_set
 
 '''Docker image part'''
 
