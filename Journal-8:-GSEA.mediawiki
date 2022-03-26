@@ -11,6 +11,7 @@ turn out we used "Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt" ins
 I had the problem that no space left on device, turns out there is two explanation to that problem. One that you actually have no space left on your hard disk (or you storage, since I think I have a SSD, not an HDD). Two that the space your docker by default or you assigned to store your docker images, has no space left. One is really likely (on mine at least), so I check 2, and turns out I have 6.2 GB out of 8 GB used, and the em docker image is ~4GB. (This is at docker desktop -> preferences (wheel icon top right) -> resources -> advance -> Disk image size.) Though, since I do not really understand what this does, I am not sure if it actually fixes it or not, but it is true that I can download the em image after I increase disk images size. 
 
 '''Docker command part'''
+
 When I used "$(pwd)":/Cytoscape_workflows instead of -v "$(pwd)":/home/rstudio/projects I could not find the stuff downloaded from the cytoscape workflow in localhost, but when I use the latter, I could. 
 
 
