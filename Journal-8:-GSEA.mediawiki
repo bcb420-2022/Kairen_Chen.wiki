@@ -12,7 +12,7 @@ Also, it seems that the rank file in the cytoscape workflow repo is exactly the 
 
 That make the assignment a lot easier, and I am going to make a guess, that the parameter of maximum geneset size of 200, minimum geneset size of 15, gene set permutation, has already been set in the protocol2_createEM.rmd file. 
 
-I found the first two, I am not sure why in GSEA 4.0.2, there is no the parameter on -permute gene_set
+I found the first two, I am not sure why in GSEA 4.0.2, there is no the parameter on -permute gene_set, but there is in the other one.
 
 '''Docker image part'''
 
