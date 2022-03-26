@@ -1,9 +1,10 @@
 '''Data'''
+
 Do we use the human from march 1 2021
 
 and what part of it do we use it
 
-turn out we used "Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt" instead.
+turn out we used "Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt" instead. (from discussion on quercus
 
 '''Docker image part'''
 
