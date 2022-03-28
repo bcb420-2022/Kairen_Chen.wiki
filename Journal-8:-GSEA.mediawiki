@@ -22,6 +22,13 @@ I had the problem that no space left on device, turns out there is two explanati
 
 When I used "$(pwd)":/Cytoscape_workflows instead of -v "$(pwd)":/home/rstudio/projects I could not find the stuff downloaded from the cytoscape workflow in localhost, but when I use the latter, I could. 
 
+''' Cytoscape '''
+
+It can't connect to cytoscape
+
+''' Java '''
+there is another issue, the example code ask for java 11, but isn't java like on 18 right now, also the gesa on the example code is not latest version. 
+
 
 '''1. Explain the reasons for using each of the above parameters.'''
 * I don't know, let me read the paper
