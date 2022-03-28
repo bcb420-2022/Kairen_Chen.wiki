@@ -32,6 +32,19 @@ Oh, I just realize that this homework assignment does not ask for the cytoscape 
 
 there is another issue, the example code ask for java 11, but isn't java like on 18 right now, also the gesa on the example code is not latest version. 
 
+'''Procedure '''
+After I ran GESA from r notebook within docker, then check the folder generate. I first look at the index, and clicked on Detailed enrichment results in html format. I assume that the phenotype na_neg is immunoreactive and na_pos is mesenchymal since on the homework assignment page it says "mesenchymal genes have positive scores, immunoreactive have negative scores". I also assume by top geneset, it means the geneset/pathway with the highest Normalized enrichment score. 
+
+also it says the in the how to interpret result "Genes with a Yes value in this column contribute to the leading-edge subset within the gene set. This is the subset of genes that contributes most to the enrichment result"
+
+one thing to note that the leading edge genes is the gene that contribute to the ES before peak score (in positive es), after peak score (in negative es)
+
+I am not sure the top gene for Immunoreactive is, since I am not sure what it is ordered by. 
+
+
+I am going to try to ran GESA with the GUI. 
+
+
 
 '''1. Explain the reasons for using each of the above parameters.'''
 * I am not sure if the rank file is a "parameter", it is just the data we are looking at, I think that is the same data from the previous homework assignment
@@ -39,19 +52,19 @@ there is another issue, the example code ask for java 11, but isn't java like on
 * based on reading the create EM pipeline r notebook, it seems like the for ranked analysis, there is only an option for gene set permutation. 
 
 '''2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: '''
-* For Mesenchymal, it is 
-* For Immunoreactive, it is
+* For Mesenchymal, it is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+* For Immunoreactive, it is HALLMARK_INTERFERON_ALPHA_RESPONSE
 
 '''3. What is its pvalue, ES, NES and FDR associated with it.'''
-* For Mesenchymal, it is 
-* For Immunoreactive, it is
+* For Mesenchymal, it is 0.0, 0.8629147, 2.5327086, 0.0
+* For Immunoreactive, it is 0.0, -0.85799634, -2.9318042, 0.0
 
 '''4. How many genes in its leading edge?'''
-* For Mesenchymal, it is 
-* For Immunoreactive, it is
+* For Mesenchymal, it is 81
+* For Immunoreactive, it is 58
 
 '''5. What is the top gene associated with this geneset.'''
-* For Mesenchymal, it is 
+* For Mesenchymal, it is FBN1
 * For Immunoreactive, it is
 
 '''References'''
