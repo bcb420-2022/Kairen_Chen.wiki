@@ -7,6 +7,11 @@
 
 : I am reading this because from the lecture I cannot understand what we are doing for assignment 3, I am hoping through reading this, I can understand it
 
+: looking at the overview figure, my first thought was that, is this what we were doing for bcb420
+
+: Also I have never read a protocol paper before, this is quite refreshing. so 60% is procedure, I guess that make sense. 
+
+: the more i read, it look more and more like what we are doing for bcb420
 === Conclusion and outlook===
 
 : words
