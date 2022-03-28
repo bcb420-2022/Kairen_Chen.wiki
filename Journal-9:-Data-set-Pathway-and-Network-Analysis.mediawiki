@@ -10,7 +10,8 @@
 
 : Based on my brief reading, I think assignment 3 wants to follow the create em pipeline, then use database to annotate it. make the network look pretty? then a theme network. and then finally the dark matter part (significant genes with no annotations)
 
-: do we need to call GESA from R, or can we use the gesa app
+: do we need to call GESA from R, or can we use the gesa app. Oh this is exciting, apparently a3 rubric said, "limited code in this assignment", I do not understand what this means "If GSEA and Cytoscape and EM performed on the fly then you can get up to 4 bonus marks on the assignment.", but I am leaning toward believe that using the gesa and cytoscape app is what ok to do. And also I have not had bonus marks since sometime in 2nd year (I think)
+
 
 
 === Conclusion and outlook===
