@@ -53,5 +53,8 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 8: GSEA]]
 
+== Paper read ==
+
+[[Journal 10: Enrichment Map Pipeline]]
 
 =Assignment=
