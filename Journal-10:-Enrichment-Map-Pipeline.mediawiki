@@ -17,7 +17,7 @@
 
 : For me, I think the paper reinforce what was mentioned in the lecture. particular the part about enrichment score
 
-: my understanding it that a pathway has multiple running sum, each for a the first n genes of the ranked list
+: my understanding it that a pathway has multiple running sum, each for a the first n genes of the ranked list 
 
 
 === Conclusion and outlook===
