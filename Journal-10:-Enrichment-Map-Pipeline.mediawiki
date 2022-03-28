@@ -12,6 +12,14 @@
 : Also I have never read a protocol paper before, this is quite refreshing. so 60% is procedure, I guess that make sense. 
 
 : the more i read, it look more and more like what we are doing for bcb420
+
+: it seems like for a3, we are doing stage 2b/step 6 and stage 3/step 7-13
+
+: For me, I think the paper reinforce what was mentioned in the lecture. particular the part about enrichment score
+
+: my understanding it that a pathway has multiple running sum, each for a the first n genes of the ranked list
+
+
 === Conclusion and outlook===
 
 : words
