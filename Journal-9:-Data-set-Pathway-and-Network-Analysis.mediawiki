@@ -10,6 +10,8 @@
 
 : Based on my brief reading, I think assignment 3 wants to follow the create em pipeline, then use database to annotate it. make the network look pretty? then a theme network. and then finally the dark matter part (significant genes with no annotations)
 
+: do we need to call GESA from R, or can we use the gesa app
+
 
 === Conclusion and outlook===
 
