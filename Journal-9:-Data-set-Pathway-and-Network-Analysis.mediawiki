@@ -8,7 +8,7 @@
 
 : Also I did not start the assignment on may 18, because on that day I did not sleep well, and the following monday, I was working something else, and then when I was planning on start on Tuesday, I breath in too much dust on Monday night since I had the bright idea of cleaning my room at night, so I felt sick for the majority of that week. 
 
-: Based on my brief reading, I think assignment 3 wants to follow the create em pipeline, then use database to annotate it. make the network look pretty? then a theme network. 
+: Based on my brief reading, I think assignment 3 wants to follow the create em pipeline, then use database to annotate it. make the network look pretty? then a theme network. and then finally the dark matter part (significant genes with no annotations)
 
 === Conclusion and outlook===
 
