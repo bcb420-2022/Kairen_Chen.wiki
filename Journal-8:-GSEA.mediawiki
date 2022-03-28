@@ -32,7 +32,9 @@ there is another issue, the example code ask for java 11, but isn't java like on
 
 
 '''1. Explain the reasons for using each of the above parameters.'''
-* I don't know, let me read the paper
+* I am not sure if the rank file is a "parameter", it is just the data we are looking at, I think that is the same data from the previous homework assignment
+* the geneset from march 2022 because that is the latest dataset (it is march 28, 2022 when I wrote this sentence), we may have worse result if we use a older geneset, as shown in lecture 
+* based on reading the create EM pipeline r notebook, it seems like the for ranked analysis, there is only an option for gene set permutation. 
 
 '''2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: '''
 * For Mesenchymal, it is 
