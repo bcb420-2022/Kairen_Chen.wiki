@@ -26,6 +26,8 @@ When I used "$(pwd)":/Cytoscape_workflows instead of -v "$(pwd)":/home/rstudio/p
 
 It can't connect to cytoscape
 
+Oh, I just realize that this homework assignment does not ask for the cytoscape visualization part. so its fine (for now), definitely not for a3 though.
+
 ''' Java '''
 
 there is another issue, the example code ask for java 11, but isn't java like on 18 right now, also the gesa on the example code is not latest version. 
