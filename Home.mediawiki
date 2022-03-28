@@ -43,6 +43,8 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 7: Differential Gene expression and Preliminary ORA]]
 
+[[Journal 9: Data set Pathway and Network Analysis]]
+
 == Homeworks ==
 
 [[Journal 5]]: Annotation Sources
