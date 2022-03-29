@@ -1,3 +1,8 @@
+= Procedure =
+We are using G:profiler
+
+= Questions =
+
 '''1. What is the top term returned in each data source?'''
 * For Go biological process, it is immune response, for Reactome, it is immune system, for Wiki Pathway, it is allograft rejection, which is consider part of immune system, and commonly occur as a result of organ transplant (i.e. transplant rejection). 
 
@@ -37,3 +42,4 @@
 '''References'''
 
 # Köbel, M., Kalloger, S. E., Boyd, N., McKinney, S., Mehl, E., Palmer, C., Leung, S., Bowen, N. J., Ionescu, D. N., Rajput, A., Prentice, L. M., Miller, D., Santos, J., Swenerton, K., Gilks, C. B., & Huntsman, D. (2008). Ovarian carcinoma subtypes are different diseases: implications for biomarker studies. PLoS medicine, 5(12), e232. https://doi.org/10.1371/journal.pmed.0050232
+# Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102
