@@ -37,4 +37,3 @@
 '''References'''
 
 # Köbel, M., Kalloger, S. E., Boyd, N., McKinney, S., Mehl, E., Palmer, C., Leung, S., Bowen, N. J., Ionescu, D. N., Rajput, A., Prentice, L. M., Miller, D., Santos, J., Swenerton, K., Gilks, C. B., & Huntsman, D. (2008). Ovarian carcinoma subtypes are different diseases: implications for biomarker studies. PLoS medicine, 5(12), e232. https://doi.org/10.1371/journal.pmed.0050232
-# uh
