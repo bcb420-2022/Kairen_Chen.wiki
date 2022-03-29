@@ -40,7 +40,7 @@ also it says the in the how to interpret result "Genes with a Yes value in this 
 
 one thing to note that the leading edge genes is the gene that contribute to the ES before peak score (in positive es), after peak score (in negative es)
 
-I am not sure the top gene for Immunoreactive is, since I am not sure what it is ordered by. 
+I am not sure the top gene for Immunoreactive is, since I am not sure what it is ordered by. (Its the bottom most gene that is the "top gene"
 
 
 I am going to try to ran GESA with the GUI. 
@@ -66,7 +66,7 @@ I am going to try to ran GESA with the GUI.
 
 '''5. What is the top gene associated with this geneset.'''
 * For Mesenchymal, it is FBN1
-* For Immunoreactive, it is
+* For Immunoreactive, it is GBP4
 
 '''References'''
 
