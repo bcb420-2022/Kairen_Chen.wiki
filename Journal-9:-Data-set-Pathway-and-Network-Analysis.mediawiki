@@ -1,10 +1,10 @@
-===Objective===
+=Objective=
 
 : Do assignment 3
 
 : Time estimated: 30 h; taken ~45 h; date started: 2022-03-28; date completed: 2022-04-05
 
-===Progress===
+=Progress=
 
 : Also I did not start the assignment on may 18, because on that day I did not sleep well, and the following monday, I was working something else, and then when I was planning on start on Tuesday, I breath in too much dust on Monday night since I had the bright idea of cleaning my room at night, so I felt sick for the majority of that week. 
 
@@ -17,6 +17,6 @@
 : I remembered, I put it in the output hits rank column (also I did use the sign of the log FC)
 
 
-=== Conclusion and outlook===
+= Conclusion and outlook=
 
 : words
