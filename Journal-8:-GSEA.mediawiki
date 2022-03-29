@@ -1,6 +1,8 @@
 = Procedure = 
 
-'''Data'''
+'''Data and Methods'''
+
+This is done using GSEA (ref 1)
 
 Do we use the human from march 1 2021
 
