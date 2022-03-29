@@ -12,7 +12,7 @@ Also, it seems that the rank file in the cytoscape workflow repo is exactly the 
 
 That make the assignment a lot easier, and I am going to make a guess, that the parameter of maximum geneset size of 200, minimum geneset size of 15, gene set permutation, has already been set in the protocol2_createEM.rmd file. 
 
-I found the first two, I am not sure why in GSEA 4.0.2, there is no the parameter on -permute gene_set, but there is in the other one.
+I found the first two, I am not sure why only in GSEA 4.0.2, there is the parameter on -permute gene_set, but there is not in the other one (later version GSEA).
 
 '''Docker image part'''
 
@@ -50,7 +50,7 @@ I am going to try to ran GESA with the GUI.
 '''1. Explain the reasons for using each of the above parameters.'''
 * I am not sure if the rank file is a "parameter", it is just the data we are looking at, I think that is the same data from the previous homework assignment
 * the geneset from march 2022 because that is the latest dataset (it is march 28, 2022 when I wrote this sentence), we may have worse result if we use a older geneset, as shown in lecture 
-* based on reading the create EM pipeline r notebook, it seems like the for ranked analysis, there is only an option for gene set permutation. 
+* based on reading the create EM pipeline r notebook, it seems like the for ranked analysis, there is only an option for gene set permutation, and for the later version, there is not even this parameter
 
 '''2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: '''
 * For Mesenchymal, it is HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
