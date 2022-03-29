@@ -1,9 +1,9 @@
-===Objective===
+=Objective=
 
 : read the paper 
 : Time estimated: 3 h; taken ~4 h; date started: 2022-03-28; date completed: 2022-04-05
 
-===Progress===
+=Progress=
 
 : I am reading this because from the lecture I cannot understand what we are doing for assignment 3, I am hoping through reading this, I can understand it
 
@@ -20,6 +20,6 @@
 : my understanding it that a pathway has multiple running sum, each for a the first n genes of the ranked list 
 
 
-=== Conclusion and outlook===
+= Conclusion and outlook=
 
 : words
