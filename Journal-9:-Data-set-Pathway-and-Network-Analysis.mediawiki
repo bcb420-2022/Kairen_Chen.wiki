@@ -16,6 +16,8 @@
 
 : I remembered, I put it in the output hits rank column (also I did use the sign of the log FC)
 
+: Ok, so turns out what are supposed to do is that, if we do it graphically, we can get full mark, but doing automating it get us the bonus mark. 
+
 
 = Conclusion and outlook=
 
