@@ -34,7 +34,7 @@ Oh, I just realize that this homework assignment does not ask for the cytoscape 
 
 there is another issue, the example code ask for java 11, but isn't java like on 18 right now, also the gesa on the example code is not latest version. 
 
-'''Procedure '''
+'''Procedure (where to find the answer)'''
 
 After I ran GESA from r notebook within docker, then check the folder generate. I first look at the index, and clicked on Detailed enrichment results in html format. I assume that the phenotype na_neg is immunoreactive and na_pos is mesenchymal since on the homework assignment page it says "mesenchymal genes have positive scores, immunoreactive have negative scores". I also assume by top geneset, it means the geneset/pathway with the highest Normalized enrichment score. 
 
