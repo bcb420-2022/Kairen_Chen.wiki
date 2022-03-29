@@ -1,3 +1,5 @@
+= Procedure = 
+
 '''Data'''
 
 Do we use the human from march 1 2021
@@ -45,7 +47,7 @@ I am not sure the top gene for Immunoreactive is, since I am not sure what it is
 
 I am going to try to ran GESA with the GUI. 
 
-
+= Questions =
 
 '''1. Explain the reasons for using each of the above parameters.'''
 * I am not sure if the rank file is a "parameter", it is just the data we are looking at, I think that is the same data from the previous homework assignment
@@ -68,6 +70,3 @@ I am going to try to ran GESA with the GUI.
 * For Mesenchymal, it is FBN1
 * For Immunoreactive, it is GBP4
 
-'''References'''
-
-# 
