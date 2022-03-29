@@ -57,4 +57,15 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 10: Enrichment Map Pipeline]]
 
+[[Journal 11: GSEA original]]
+
+[[Journal 12: outdated gene annotation impact]]
+
+[[Journal 13: ORA]]
+
+[[Journal 14: edgeR protocol]]
+
+[[Journal 15: normalization method for RNAseq]]
+
+[[Journal 16: tmm normalization]]
 =Assignment=
