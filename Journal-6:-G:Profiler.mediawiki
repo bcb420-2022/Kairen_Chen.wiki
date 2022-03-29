@@ -1,5 +1,5 @@
 = Procedure =
-We are using G:profiler
+We are using G:profiler (ref 2)
 
 = Questions =
 
@@ -42,4 +42,5 @@ We are using G:profiler
 '''References'''
 
 # Köbel, M., Kalloger, S. E., Boyd, N., McKinney, S., Mehl, E., Palmer, C., Leung, S., Bowen, N. J., Ionescu, D. N., Rajput, A., Prentice, L. M., Miller, D., Santos, J., Swenerton, K., Gilks, C. B., & Huntsman, D. (2008). Ovarian carcinoma subtypes are different diseases: implications for biomarker studies. PLoS medicine, 5(12), e232. https://doi.org/10.1371/journal.pmed.0050232
-# Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102
+
+# Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic acids research, 47(W1), W191–W198. https://doi.org/10.1093/nar/gkz369
