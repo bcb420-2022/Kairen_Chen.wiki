@@ -35,6 +35,15 @@
 : Oh I do not remember if I mentioned this, but the mothers do not have a mutation in CRX, since CRX-LCA is caused by a dominant gene, (that being CRX). That means that control do not have mutation in CRX at all. 
 
 
+: maybe I should have a class file, but how to create that?
+
+: i dont need to Select Filter genes by expressions, since this is preranked, so there is no expression file (it uses rank file)
+
+: I am shocked that cytoscape is so fast and the graph is so pretty
+
+: also I do need that class file, since I cannot tell which pathway is from which phenotype
+
+
 = Conclusion and outlook=
 
 : words
