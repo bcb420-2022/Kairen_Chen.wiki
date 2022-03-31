@@ -1,7 +1,7 @@
 =Objective=
 
 : read the paper 
-: Time estimated: 3 h; taken ~4 h; date started: 2022-03-28; date completed: 2022-04-05
+: Time estimated: 3 h; taken ~10 h; date started: 2022-03-28; date completed: 2022-04-05
 
 =Progress=
 
@@ -19,6 +19,10 @@
 
 : my understanding it that a pathway has multiple running sum, each for a the first n genes of the ranked list 
 
+
+: Professor Isserlin told me that she has a updated version of the protocol (not as a publication), so for the rest of the journal I am going be instead be read that one.
+
+: 
 
 = Conclusion and outlook=
 
