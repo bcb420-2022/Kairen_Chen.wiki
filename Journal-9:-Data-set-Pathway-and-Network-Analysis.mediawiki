@@ -19,6 +19,13 @@
 : Ok, so turns out what are supposed to do is that, if we do it graphically, we can get full mark, but doing automating it get us the bonus mark. 
 
 
+: I am going to modify assignment 2, to get me the ranked genes, (save it as a file). 
+
+: then I will try to run GESA graphically
+
+
+
+
 = Conclusion and outlook=
 
 : words
