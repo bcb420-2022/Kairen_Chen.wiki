@@ -23,6 +23,8 @@
 
 : then I will try to run GESA graphically
 
+: I am going to assume that we are using the same kind of gmt file for our assignment 
+
 
 
 
