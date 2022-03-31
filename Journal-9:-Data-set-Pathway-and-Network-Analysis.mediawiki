@@ -30,6 +30,9 @@
 
 : should try with and without setting Enrichment Statistics to p2
 
+: looking at the result, although most genes are unregulated, I do want to say that they do not matter, since what is different between the control and the experiment is that the gene in question has a mutation in its transactivation domain. 
+
+: Oh I do not remember if I mentioned this, but the mothers do not have a mutation in CRX, since CRX-LCA is caused by a dominant gene, (that being CRX). That means that control do not have mutation in CRX at all. 
 
 
 = Conclusion and outlook=
