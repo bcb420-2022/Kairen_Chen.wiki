@@ -28,6 +28,8 @@
 : I am going to assume that we are using the same kind of gmt file for our assignment 
 
 
+: should try with and without setting Enrichment Statistics to p2
+
 
 
 = Conclusion and outlook=
