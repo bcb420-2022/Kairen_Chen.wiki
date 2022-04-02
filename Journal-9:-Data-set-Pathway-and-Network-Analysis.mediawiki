@@ -47,7 +47,15 @@
 
 : OR not, because my na neg nodes are not showing up, why??
 
-: could read the auto annotate docs https://autoannotate.readthedocs.io/en/latest/
+: could read the auto annotate docs https://autoannotate.readthedocs.io/en/latest/'
+
+
+
+: I only read in the na neg file, and then it say no gene set do not pass filter 
+: I am guessing that is why a lot of gene sets do not show up on the network
+: I wonder what happens I do GESA with only negative ranks genes
+: you know, there is one situation that the upregulated genes matter, if CRX actually repressed normally, so that if CRX is not transcribed, then they do not get repressed and therefore is unregulated
+
 
 
 = Conclusion and outlook=
