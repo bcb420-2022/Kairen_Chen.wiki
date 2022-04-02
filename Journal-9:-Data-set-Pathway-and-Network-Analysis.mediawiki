@@ -43,6 +43,12 @@
 
 : also I do need that class file, since I cannot tell which pathway is from which phenotype
 
+: I need the class file for the separating two phenotype on option B
+
+: OR not, because my na neg nodes are not showing up, why??
+
+: could read the auto annotate docs https://autoannotate.readthedocs.io/en/latest/
+
 
 = Conclusion and outlook=
 
