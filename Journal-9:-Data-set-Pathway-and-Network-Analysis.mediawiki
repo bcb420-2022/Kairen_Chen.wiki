@@ -64,8 +64,12 @@
 : you know, there is one situation that the upregulated genes matter, if CRX actually repressed normally, so that if CRX is not transcribed, then they do not get repressed and therefore is unregulated
 
 
-== defining major biological themes==
+== defining major biological themes and Creation of the simplified network==
 : could read the auto annotate docs https://autoannotate.readthedocs.io/en/latest/'
+
+: essentially, group then nodes, name the group, collapse all nodes in a group into 1 new node
+
+== Manual arrangement of network nodes and updating of theme labels ==
 
 = Conclusion and outlook=
 
