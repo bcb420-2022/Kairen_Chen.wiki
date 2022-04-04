@@ -51,7 +51,7 @@
 
 : According to uniprot, entrez and other publication, I think that CRX is an activator, however, who know that if one of the gene afterward in its network is not a repressor, so when CRX is not transcribed, these gene are instead activated. 
 
-: so I am going to do 2 enrichment map 
+: so I am going to do 2 enrichment map, since each the unregulated genesets have a much lower q-value than the unregulated geneset
 
 
 == organization and clarification of network ==
