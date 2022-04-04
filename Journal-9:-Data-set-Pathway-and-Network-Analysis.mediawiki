@@ -49,6 +49,10 @@
 
 : also I do need that class file, since I cannot tell which pathway is from which phenotype
 
+: According to uniprot, entrez and other publication, I think that CRX is an activator, however, who know that if one of the gene afterward in its network is not a repressor, so when CRX is not transcribed, these gene are instead activated. 
+
+: so I am going to do 2 enrichment map 
+
 
 == organization and clarification of network ==
 === Separating phenotypes ===
