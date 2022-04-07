@@ -14,7 +14,7 @@
 
 
 
-== making enrichment map from GESA ==
+== Making Enrichment Map from GESA ==
 : I think that GESA will have trouble reading my rank file with blank or NA HGNC symbols, I should remove them, also I do not remember which line of code generated the rank file, need to find that out
 
 : I remembered, I put it in the output hits rank column (also I did use the sign of the log FC)
@@ -72,23 +72,23 @@
 : you know, there is one situation that the upregulated genes matter, if CRX actually repressed normally, so that if CRX is not transcribed, then they do not get repressed and therefore is unregulated
 
 
-== defining major biological themes and Creation of the simplified network==
+== Defining Major Biological Themes and Creation of the simplified network==
 : could read the auto annotate docs https://autoannotate.readthedocs.io/en/latest/'
 
 : essentially, group then nodes, name the group, collapse all nodes in a group into 1 new node
 
 == Manual arrangement of network nodes and updating of theme labels ==
 
-I did that for when I set the q-values lower, but since the number of nodes is a lot of more, I did not do that
+: I did that for when I set the q-values lower, but since the number of nodes is a lot of more, I did not do that
 
 == specific pathway annotation ==
-before collapse, get a node, look at shared name, that is the pathway 
+: before collapse, get a node, look at shared name, that is the pathway 
 
-and based on which source it comes from, you can search it at that source
+: and based on which source it comes from, you can search it at that source
 
-you can then import that network into cytoscape
+: you can then import that network into cytoscape
 
-also you could order it by NES, to find a pathway
+: also you could order it by NES, to find a pathway
 
 
 = Conclusion and outlook=
