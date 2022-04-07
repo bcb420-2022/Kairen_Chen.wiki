@@ -49,6 +49,8 @@ I am not sure the top gene for Immunoreactive is, since I am not sure what it is
 
 I am going to try to ran GESA with the GUI. 
 
+4/7 addition: I forgot to add something after asking a question, so the geneset with a negative NES, it top gene is indeed at the bottom
+
 = Questions =
 
 '''1. Explain the reasons for using each of the above parameters.'''
