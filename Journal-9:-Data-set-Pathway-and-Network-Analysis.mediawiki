@@ -54,6 +54,11 @@
 : so I am going to do 2 enrichment map, since each the unregulated genesets have a much lower q-value than the unregulated geneset
 
 
+
+: After going to the q&a session, and according to Professor Isserlin's advice, I realize that q-value and because of that one situation where up-regulation matters (though enrichment map at 0.01 does not suggest so). 
+
+I could try 0.001, but then manual arrangement would take too long, since I have that problem, where some of the node overlay on top of each other, when collapsing
+
 == organization and clarification of network ==
 === Separating phenotypes ===
 : I need the class file for the separating two phenotype on option B
@@ -74,6 +79,19 @@
 : essentially, group then nodes, name the group, collapse all nodes in a group into 1 new node
 
 == Manual arrangement of network nodes and updating of theme labels ==
+
+
+== option 2 ==
+before collapse, get a node, look at shared name, that is the pathway 
+
+and based on which source it comes from, you can search it at that source
+
+
+you can then import that network into cytoscape
+
+
+also you could order it by NES, to find a pathway
+
 
 = Conclusion and outlook=
 
