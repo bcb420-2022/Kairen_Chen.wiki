@@ -55,12 +55,11 @@
 
 
 
-: After going to the q&a session, and according to Professor Isserlin's advice, I realize that q-value and because of that one situation where up-regulation matters (though enrichment map at 0.01 does not suggest so). 
+: After going to the q&a session, and according to Professor Isserlin's advice, I realize that q-value of down-regulated geneset are low anyway and because of that one situation where up-regulated geneset matters (the significant genes though enrichment map at 0.01 show that  ). 
 
-I could try 0.001, but then manual arrangement would take too long, since I have that problem, where some of the node overlay on top of each other, when collapsing
+: I could try 0.001, but then manual arrangement would take too long, since I have that problem, where some of the node overlay on top of each other, when collapsing. Though maybe not, I could just use the grid layout and not manual rearrange too much.
 
 == organization and clarification of network ==
-=== Separating phenotypes ===
 : I need the class file for the separating two phenotype on option B
 
 : OR not, because my na neg nodes are not showing up, why??
@@ -80,15 +79,14 @@ I could try 0.001, but then manual arrangement would take too long, since I have
 
 == Manual arrangement of network nodes and updating of theme labels ==
 
+I did that for when I set the q-values lower, but since the number of nodes is a lot of more, I did not do that
 
-== option 2 ==
+== specific pathway annotation ==
 before collapse, get a node, look at shared name, that is the pathway 
 
 and based on which source it comes from, you can search it at that source
 
-
 you can then import that network into cytoscape
-
 
 also you could order it by NES, to find a pathway
 
