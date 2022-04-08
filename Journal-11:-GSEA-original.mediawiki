@@ -35,6 +35,16 @@
 
 : I haven't thought about, but in a extreme example, indeed that with a geneset that is the middle, would be like decrement, decrement, and then increment increment increment... so that would have it would also have a high positive ES, while not being significantly up-regulated. 
 
+: also it uses FWER instead of FDR (though I guess they must have made a change, since the version I am using show both)
+
+=== Leading edge subset ===
+
+: I remember I wrote this down in GSEA journal, but to reiterate, up-regulated: leading edge subset is before max, down-regulated: leading edge subset is after min
+
+: essentially it is the genes that are both up-regulated and significant in a up-regulate geneset, and genes that are both down-regulated and significant in a geneset
+
+: oh that is the why the top gene for down-regulated geneset is at the bottom, since it is the gene with the highest q-value, and down-regulated (the one at the top is just a up-regulated gene with the highest q-value) 
+
 
 == Result ==
 
