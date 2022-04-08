@@ -1,6 +1,6 @@
 
 =Objective=
-: understand GSEA, and why my down-regulated geneset have lower q-values
+: understand GSEA, and why my down-regulated geneset have higher q-values
 
 : Time estimated: 2 h; taken 4 h; date started: 2022-04-08; date completed: 2022-04-08
 
