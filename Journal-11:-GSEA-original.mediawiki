@@ -36,7 +36,7 @@
 : "FDR is ... computed by comparing the tails of the observed and null distributions for the NES", I think that means it is done in the same way as p-value
 
 
-=== differences ====
+=== Differences ===
 : what the difference (the difference between the preliminary version and the GSEA method) is trying is that if they look at each gene with equal important, when doing the running sum, for geneset that have genes occurs in the middle of the list, would have high score, but it not important, since it is neither up-regulated nor down-regulated.
 
 : I haven't thought about, but in a extreme example, indeed that with a geneset that is the middle, would be like decrement, decrement, and then increment increment increment... so that would have it would also have a high positive ES, while not being significantly up-regulated. 
