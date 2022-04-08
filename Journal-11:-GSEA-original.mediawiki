@@ -7,7 +7,7 @@
 =Progress=
 
 
-= Introduction =
+== Introduction ==
 
 : so far, it seems similar to what the lecture has mentioned
 
@@ -17,6 +17,9 @@
 
 
 : either way, what GSEA do is take a geneset and see whether its constituents occurs more at the top, or the bottom. In my case, occurs more at top means up regulated, and occurs more at bottom means down regulated.  
+
+== Methods ==
+
 
 = Conclusion and outlook=
 
