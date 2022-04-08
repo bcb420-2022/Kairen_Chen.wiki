@@ -22,6 +22,12 @@
 
 : It funny that for once, the figure is harder to understand the words
 
+: so for enrichment score: a geneset in the up-regulated would get to the max of the running sum first, then decrease, since it would be, in an extreme example, increment, increment, increment... decrement, decrement, decrement.
+
+: and an down-regulated geneset would be decrement, decrement, decrement..., increment, increment, increment, so it would get the min of the running sum first, and then increase 
+
+: ok, what does it means why it say it permute phenotype/class labels, and does it have to do with the number of permutation, and what does it have to do with it
+
 = Conclusion and outlook=
 
 Describe ...
