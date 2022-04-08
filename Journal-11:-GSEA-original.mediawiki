@@ -22,15 +22,21 @@
 
 : It funny that for once, the figure is harder to understand the words
 
+=== Enrichment score ===
+
 : so for enrichment score: a geneset in the up-regulated would get to the max of the running sum first, then decrease, since it would be, in an extreme example, increment, increment, increment... decrement, decrement, decrement.
 
 : and an down-regulated geneset would be decrement, decrement, decrement..., increment, increment, increment, so it would get the min of the running sum first, and then increase 
+
+
+=== p-value and q-value ===
 
 : ok, what does it means why it say it permute phenotype/class labels, and does it have to do with the number of permutation, and what does it have to do with it
 
 : "FDR is ... computed by comparing the tails of the observed and null distributions for the NES", I think that means it is done in the same way as p-value
 
 
+=== differences ====
 : what the difference (the difference between the preliminary version and the GSEA method) is trying is that if they look at each gene with equal important, when doing the running sum, for geneset that have genes occurs in the middle of the list, would have high score, but it not important, since it is neither up-regulated nor down-regulated.
 
 : I haven't thought about, but in a extreme example, indeed that with a geneset that is the middle, would be like decrement, decrement, and then increment increment increment... so that would have it would also have a high positive ES, while not being significantly up-regulated. 
@@ -50,8 +56,16 @@
 
 : they are not important to my objective, so I am skipping it
 
+=== discussion ===
 
+: it mainly talks about the advantage of GSEA and how its result are good, not important to me also 
+
+=== appendix ===
 
 = Conclusion and outlook=
+
+: so each genes is reassigned what phenotype is it (for 1000 times, if it is 1000 permutations), and ES is calculate from this again, after doing 1000 permutation, we get a distribution of ES
+
+: that is why more permutation is better, since it basically is the size of the sample for the distribution, and target sample size will be closer to the actually distribution 
 
 Describe ...
