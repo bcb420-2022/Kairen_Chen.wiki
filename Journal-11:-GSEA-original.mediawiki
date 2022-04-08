@@ -11,7 +11,9 @@
 
 : so far, it seems similar to what the lecture has mentioned
 
-: Notes ...
+: ok so, based on the limitation it mentions (not of GSEA), does that mean the gene my analysis is actually is too different due to not come from the same genome but instead from a parent and child pair?, so that the genes that are of interest are not statistically different?
+
+: I remember that to judge whether something is statistically significant, in a simplified explanation, is to see if the event happening is smaller than random chance?
 
 = Conclusion and outlook=
 
