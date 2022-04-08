@@ -28,6 +28,10 @@
 
 : ok, what does it means why it say it permute phenotype/class labels, and does it have to do with the number of permutation, and what does it have to do with it
 
+: "FDR is ... computed by comparing the tails of the observed and null distributions for the NES", I think that means it is done in the same way as p-value
+
+
+
 = Conclusion and outlook=
 
 Describe ...
