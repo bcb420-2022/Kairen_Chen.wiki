@@ -24,14 +24,14 @@ Describe ...
 <!-- BEGIN sample entry -->
 
 
-== (Example Journal Entry) Explore Cytoscape ==
+= (Example Journal Entry) Explore Cytoscape =
 
-=== Objective===
+== Objective==
 : Write R code to generate a random network. Explore it with Cytoscape.
 
 Time estimated: 2 h; taken 4 h; date started: 2017-09-16; date completed: 2017-09-18
 
-===Progress===
+==Progress==
 
 ;R code for a random network.
 : Cytoscape can read networks in [http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats#SIF_format SIF format]. Wrote the following code to generate N random nodes with random interactions and write them to file.
@@ -43,12 +43,12 @@ Time estimated: 2 h; taken 4 h; date started: 2017-09-16; date completed: 2017-0
 *:Worked through an introductory tutorial from http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:Introduction_to_Cytoscape_3.1-part2 Noteworthy: nodes can be coloured by attribute values.
 *:Loaded my own SIF file with the File → Import → Network → File option. Explored various layout options and visualization styles. Manually added nodes and edges with the options one gets when ctrl-clicking on the canvas.
 
-=== Conclusion and outlook===
+== Conclusion and outlook==
 
 * Creating layouts, applying styles, adding nodes and edges with Cytoscape seems straightforward and creates evocative images.
 * Analyzing and interpreting the network needs more thought. Need to explore ideas and tools for network analysis next - e.g. clustering tools, enrichment tools, motif discovery ...
 * Next: write some code to create attribute values for nodes, import the values, and have Cytoscape style the nodes accordingly.
 
 
-=== Notes and References ===
+== Notes and References ==
 
