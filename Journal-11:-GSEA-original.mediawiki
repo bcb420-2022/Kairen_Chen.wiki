@@ -15,6 +15,9 @@
 
 : I remember that to judge whether something is statistically significant, in a simplified explanation, is to see if the event happening is smaller than random chance?
 
+
+: either way, what GSEA do is take a geneset and see whether its constituents occurs more at the top, or the bottom. In my case, occurs more at top means up regulated, and occurs more at bottom means down regulated.  
+
 = Conclusion and outlook=
 
 Describe ...
