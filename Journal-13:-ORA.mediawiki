@@ -1,0 +1,29 @@
+=Objective=
+: read the paper "Toward a gold standard for benchmarking gene set
+enrichment analysis"
+
+: Time estimated: 2 h; taken 2 h; date started: 2022-04-12; date completed: 2022-04-12
+
+=Progress=
+
+== Introduction ==
+: enrichment method include ORA and GSEA, like we covered in lecture
+
+: categories includes competitive + self-contained, overrepresentation + gene set scoring + network based, directional + mixed.
+
+: lastly, assessing which method still could be done better
+
+: also I had not realize, but this paper was published in 2021
+
+== Method ==
+
+: Do I need to know how they did the benchmarking? I mean that does not seem too related to the course
+
+: It says that they distinguish between enrichment tools and enrichment method, what is the difference when it comes to benchmarking
+
+
+= Conclusion and outlook=
+
+: Oh, so I think this was a way for us to survey the thresholded and non-thresholded enrichment methods (or ORA and GSEA), to use in our assignment. But, even if I had read this paper before doing a2 and a3, I still would have chosen g:profiler and GSEA because g:profiler was easy to use and we already had to know how to use it from the homework, and GSEA because we have that protocol paper and r-notebook to guide us how to use it.
+
+Describe ...
