@@ -1,16 +1,25 @@
 =Objective=
 : text ...
 
-: Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
+: Time estimated: 4 h; taken 4 h; date started: 2022-04-12; date completed: 2022-04-12
 
 =Progress=
 
-;Activity 1
-: Notes ...
+: I think it might not be worthwhile to read the protocol part, since we didn't (in assignment 2) strictly follow that
 
-;Activity 2
-: Notes ...
+: also, why isn't there a limma paper in papers to read
+
+: I am not sure why but the development of protocol and variation and extension of protocol was especially confusing to me
+
+: the author say that edgeR and DEseq are pretty good
+
+: 2 key difference of DEseq and edgeR, default normalization (but I guess that is not important since it can be changed), and dipersion estimation
+
+: uh, its better to have replicates because it tell us that it is reproducible, but without them, analysis still could be done
+
+: this was much clearer, difference between designed experiment and observational studies, the former is better controlled. Also, apparently, that having lot of replicates in designed experiment can be expensive, without providing much benefit
+
 
 = Conclusion and outlook=
 
-Describe ...
+: I think the reason why this paper seems so confusing to me is because the level of familiarity with RNA-seq this paper assume the its readers have is above what I am familiar with. 
