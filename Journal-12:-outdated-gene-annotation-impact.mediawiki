@@ -1,14 +1,25 @@
 =Objective=
 : check if this paper mention anything that the lecture did not
 
-: Time estimated: 2 h; taken 2 h; date started: 2022-04-12; date completed: 2022-04-12
+: Time estimated: 2 h; taken 1 h; date started: 2022-04-12; date completed: 2022-04-12
 
 =Progress=
 
-: Notes ...
+: number of pathways (annotation) double from 2009-2016
 
-: Notes ...
+: go term have longer paths and more parents
+
+: more gene are high confidence well described
+
+: 74% of 2016 term are missing when 2010 term were used, in a high confidence data set, 80% was not there and its because of updated annotation not new ones. around 3/4 of the 2010 result are from IEA
+
+: there is also loss of pathway (12%
+
+: some example that were caused by it, glucose signalling pathway help brain-tumor-initiating cells overcome starvation is only appear in current annotation (though I am not sure what are brain-tumor-initiating cells). 13 clinical actionable pathway for cancer immunotherapy.
+
+: by using outdated annotation, research their gene list were not significant, but also, this shows that there is value in reanalyzing old data. 
 
 = Conclusion and outlook=
 
-Describe ...
+: It does sound like that reanalyzing old data has values make our course project sound more interesting, (thought my study was published in 2021, so maybe not?) 
+
