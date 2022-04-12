@@ -19,11 +19,30 @@ enrichment analysis"
 
 : Do I need to know how they did the benchmarking? I mean that does not seem too related to the course
 
-: It says that they distinguish between enrichment tools and enrichment method, what is the difference when it comes to benchmarking
+: It says that they distinguish between enrichment tools and enrichment method, what is the difference when it comes to benchmarking?
+
+
+== Result ==
+
+: Microarray enrichment methods can be used on RNA-seq data with variance stabilizing transformation
+
+: It also say that adding RNA-seq differential expression methods (edgeR) in permutation method (GSEA) takes more time and does not give better result
+
+: ORA assume independence between the gene that are differential expressed, 
+
+: permutation procedure is not good if the p-values are 0
+
+: how many gene set are significant is strongly influenced on the self contained or competitive, so each method needs a different approach to control type I and type II error
+
+: for competitive method, relax multiple hypothesis error
 
 
 = Conclusion and outlook=
 
 : Oh, so I think this was a way for us to survey the thresholded and non-thresholded enrichment methods (or ORA and GSEA), to use in our assignment. But, even if I had read this paper before doing a2 and a3, I still would have chosen g:profiler and GSEA because g:profiler was easy to use and we already had to know how to use it from the homework, and GSEA because we have that protocol paper and r-notebook to guide us how to use it.
+
+: Also, this paper was harder to understand than GSEA or enrichmentmap pipeline or outdated gene annotations
+
+
 
 Describe ...
