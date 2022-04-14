@@ -1,9 +1,45 @@
 I already went to the majority of these during bch441, so there are very little actual information on the separate journal entries, so I have compile a summary of those journal entries
 
 
-Chapter 6 Data Backup Best Practice
+=2 Wiki - Editing=
+
+the journal and the assignment for bch441 were done on a wiki, I think I have reasonably familiar with wiki editing
+
+=3 Your Course Journal=
+
+I did wrote a whole journal for bcb441
+
+I think that journal format are more important, when there is more content to it, if it is very short, then a specific format hardly seems necessarily
+
+=4 Insights!=
+
+for this, there was a separate page in bch441, but I think it make more sense (and which I have done) to put these insight in my journal for bcb420
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Insights!
+
+= 5 Plagiarism and academic integrity =
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Journal#1.1_Plagiarism
+
+= 6 Data Backup Best Practice=
 
 I have already turn on Time Machine on my mac
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Journal#1.2_Backups
+
+= 7 Netiquette - (Network Etiquette) = 
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Journal#1.4_Netiquette
+
+= 8 Technical Questions =
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Journal#1.5_Technical_Question
+
+= 9 Information Sources for Bioinformatics = 
+
+http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Kai_Ren_Chen/Journal#1.6_Info_Sources
+
+
 
 
 
