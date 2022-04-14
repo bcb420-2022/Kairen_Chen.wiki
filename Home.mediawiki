@@ -36,8 +36,11 @@ Email: kairen.chen@mail.utoronto.ca
 
 [[Journal 2-99: R Basics Summary]]
 
-== Assignments==
+== Bioinformatics Basics ==
 
+[[Journal 3-99: Bioinformatics Basics Summary]]
+
+== Assignments==
 
 [[Journal 4]]: Data Set selection and initial Processing
 
