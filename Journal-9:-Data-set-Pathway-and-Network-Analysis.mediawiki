@@ -96,4 +96,6 @@
 
 = Conclusion and outlook=
 
-: words
+: I finally found an interpretation of my GSEA result compare to my g:profiler, to summarize, GSEA consider all signal, but g:profiler does not since one is non-thresholded and one is thresholded. 
+
+: this lead me to believe that maybe non-thresholded is better for something that affect the whole system (retinal organoid development, and threshold is good for something that only affect a small component of that system (photoreceptor development)
